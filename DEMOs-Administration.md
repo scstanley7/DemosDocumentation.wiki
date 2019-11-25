@@ -20,3 +20,5 @@ How it works: for the views of the fellows and those who do not have admin privi
 ## Qualtrics: Prosopographic Data
 
 [Documentation]( https://docs.google.com/document/d/1zs7UQ0BSQB_MiT_DKhcwUvpIPano30eznqfm-gpfPfY/edit?usp=sharing)
+
+* Link for actual survey must be created and sent out by Sarah Stanley
