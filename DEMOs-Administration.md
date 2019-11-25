@@ -1,3 +1,5 @@
+This page contains administrative related documentation for DEMOs
+
 ## Administrative Documentation
 Add my(Wynona) documentation and describe/summarize what each sheet contains
 Possibly include notes from individual check-in meetings(currently in Fellows Notes-Fall19 in the DEMOS google drive)
