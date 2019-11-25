@@ -10,7 +10,7 @@ This page contains DEMOs workflows
 
 ### Fellowships:
 
-* [HathiTrust Fellow/Grant](https://www.hathitrust.org/grants)-not sure if this the correct documentation, but I will keep it here for now
+* [HathiTrust Fellow/Grant](https://www.hathitrust.org/grants)-not sure if this the correct documentation, but I will keep it here for now(Wynona 11/25 comment)
 * [NEH Fellowship](https://www.neh.gov/grants/research/fellowships)
 * Seed Funding Proposal
 
