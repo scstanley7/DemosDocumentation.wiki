@@ -5,7 +5,7 @@
 *Place Summary of the Center or use of wiki here
 
 
-[DEMOs WorkFlows](https://github.com/scstanley7/DemosDocumentation/wiki/Workflows)
+[DEMOs WorkFlows](https://github.com/scstanley7/DemosDocumentation/wiki/DEMOs-Workflows)
 <br>
 [DEMOs Administration](https://github.com/scstanley7/DemosDocumentation/wiki/DEMOs-Administration)
 <br>
