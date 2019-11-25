@@ -12,7 +12,7 @@ How it works: for the views of the fellows and those who do not have admin privi
 ### THATCamp
 * [THATCamp 2019 Site]( http://tlh2019.thatcamp.org/)
 * [THATCamp 2020 Site]( http://tlh2020.thatcamp.org/)
-* [THATCamp Planning Requirements(Google Doc)]( https://docs.google.com/document/d/1A0LrJiFPQwk9FJzgDb-fIZCQw-J7_Acd8BO6Bdms7s8/edit?usp=sharing)
+* [THATCamp Planning Documentation]( https://docs.google.com/document/d/1A0LrJiFPQwk9FJzgDb-fIZCQw-J7_Acd8BO6Bdms7s8/edit?usp=sharing)
 * [TeamWeek Gantt Chart for ThatCamp](https://app.teamweek.com/#pp/QBYcjOSaHG1Ld-hAc2cB20H6v_o90FMG)
 
 ## Qualtrics: Prosopographic Data
