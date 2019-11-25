@@ -1,6 +1,6 @@
 # Welcome to the Demos Center Wiki
 
-![DEMOs Homepage photo](https://photos.app.goo.gl/w596QU6LXyCgtisK7)
+![DEMOs Homepage photo](https://www.insidehighered.com/sites/default/server_files/media/Digital%20Humanities_1.jpg)
 
 *Place Summary of the Center or use of wiki here
 
