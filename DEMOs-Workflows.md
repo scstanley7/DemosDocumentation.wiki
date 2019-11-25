@@ -1,4 +1,4 @@
-*This page contains DEMOs workflows
+This page contains DEMOs workflows
 
 ## Grant writing/fellowship applications
 
