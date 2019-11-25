@@ -5,6 +5,8 @@ Possibly include notes from individual check-in meetings(currently in Fellows No
 ## Organization Applications: Asana & TeamWeek
 How it works: for the views of the fellows and those who do not have admin privileges
 
+[TeamWeek Documentation]( https://docs.google.com/document/d/1CPKQkqqkdAqewamHe13FPo78Dnr2872MJbSQu15ZjLY/edit?usp=sharing)
+
 ## Event Planning
 
 ### THATCamp
@@ -15,4 +17,4 @@ How it works: for the views of the fellows and those who do not have admin privi
 
 ## Qualtrics: Prosopographic Data
 
-Sarah Stanley(admin of survey) will need to add link of Qualtrics(since qualtrics only allows admin(s)/owner(s) of surveys to distribute them) 
+[Documentation]( https://docs.google.com/document/d/1zs7UQ0BSQB_MiT_DKhcwUvpIPano30eznqfm-gpfPfY/edit?usp=sharing)
