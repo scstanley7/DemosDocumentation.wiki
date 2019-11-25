@@ -5,7 +5,7 @@ This page contains DEMOs workflows
 * Toolkits
 ### List past and current involved scholarships/grant here???
 * [Mellon](https://mellon.org/programs/higher-education-and-scholarship-humanities/)
-* [ACLS](https://www.acls.org/programs/acls/)Grant-Coggshell
+* [ACLS](https://www.acls.org/programs/acls/) - Grant-Coggshell
 
 
 ### Fellowships:
@@ -82,7 +82,7 @@ Websites for DH(add when it is done-currently Suzzanee is working on it)
 
 * [Hathitrust](https://www.hathitrust.org/)
 
-* Does have some current limitations though(which are listed in Riibo Documentation in Fall 2019 Notes)
+* Does have some current limitations though(which are listed in Ribo Documentation in Fall 2019 Notes)
 
 
 ## VR,MR,AR
