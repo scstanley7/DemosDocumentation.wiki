@@ -8,6 +8,9 @@ Possibly include notes from individual check-in meetings(currently in Fellows No
 How it works: for the views of the fellows and those who do not have admin privileges
 
 [TeamWeek Documentation]( https://docs.google.com/document/d/1CPKQkqqkdAqewamHe13FPo78Dnr2872MJbSQu15ZjLY/edit?usp=sharing)
+<br>
+<br>
+[Asana Documentation]( https://docs.google.com/document/d/1CPKQkqqkdAqewamHe13FPo78Dnr2872MJbSQu15ZjLY/edit?usp=sharing)
 
 ## Event Planning
 
@@ -22,3 +25,13 @@ How it works: for the views of the fellows and those who do not have admin privi
 [Documentation]( https://docs.google.com/document/d/1zs7UQ0BSQB_MiT_DKhcwUvpIPano30eznqfm-gpfPfY/edit?usp=sharing)
 
 * Link for actual survey must be created and sent out by Sarah Stanley
+
+## Administrative Contacts
+
+[Tarez Graban](https://english.fsu.edu/faculty/tarez-graban)
+[Allen Romano](http://pih.fsu.edu/person/allen-romano)
+[Sarah Stanley](https://guides.lib.fsu.edu/prf.php?account_id=78942)
+<br>
+<br>
+*If not believed necessary, this section can be taken out later(11/25 edits Wynona)
+
