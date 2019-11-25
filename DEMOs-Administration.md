@@ -10,7 +10,7 @@ How it works: for the views of the fellows and those who do not have admin privi
 [TeamWeek Documentation]( https://docs.google.com/document/d/1CPKQkqqkdAqewamHe13FPo78Dnr2872MJbSQu15ZjLY/edit?usp=sharing)
 <br>
 <br>
-[Asana Documentation]( https://docs.google.com/document/d/1CPKQkqqkdAqewamHe13FPo78Dnr2872MJbSQu15ZjLY/edit?usp=sharing)
+[Asana Documentation](https://asana.com/guide/get-started/begin/quick-start)
 
 ## Event Planning
 
