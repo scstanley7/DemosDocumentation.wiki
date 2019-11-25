@@ -4,14 +4,14 @@ This page contains DEMOs workflows
 
 * Toolkits
 ### List past and current involved scholarships/grant here???
-* Mellon
-* ACLS(grant-Coggshell)
+* [Mellon](https://mellon.org/programs/higher-education-and-scholarship-humanities/)
+* [ACLS](https://www.acls.org/programs/acls/)Grant-Coggshell
 
 
 ### Fellowships:
 
-* HathiTrust Fellowship
-* NEH Fellowship
+* [HathiTrust Fellow/Grant](https://www.hathitrust.org/grants)-not sure if this the correct documentation, but I will keep it here for now
+* [NEH Fellowship](https://www.neh.gov/grants/research/fellowships)
 * Seed Funding Proposal
 
 
@@ -20,15 +20,16 @@ This page contains DEMOs workflows
 
 ### Hastag(Instagram) Scrappers
 (recommended due to the loss of Instagram API - Found in “technicalworkflows” folder in Google Drive)
-* InstaCrawlR 
-* python instagram scraper
+* [InstaCrawlR](https://github.com/JonasSchroeder/InstaCrawlR)
+* python instagram scraper - figure out which specific instagram scanner was utilized(notes 11/25)
 
 ### Twitter Scappers
 
 
 ## Data Cleansing
 
-* OpenRefine
+* [OpenRefine](https://openrefine.org/)
+* [Open Refine Github](https://github.com/OpenRefine/OpenRefine)
 
 * Explain process used to clean corpus?(possible showcase in the wiki)
 
@@ -39,14 +40,13 @@ This page contains DEMOs workflows
 
 ## Textual Analysis
 
-* RStudio( sentiment analysis; topic modeling)-Coggeshall 
+* [RStudio](https://rstudio.com/)( sentiment analysis; topic modeling)-Coggeshall 
 
 ## Topic Modeling
 
 * Work samples(with possible work samples or screenshots)
 
 ## R Learning resources
-
 
 * Place R learning resources used by Fellows here?
 
@@ -80,7 +80,7 @@ Websites for DH(add when it is done-currently Suzzanee is working on it)
 
 ## Literature Resources
 
-* https://www.hathitrust.org/
+* [Hathitrust](https://www.hathitrust.org/)
 
 * Does have some current limitations though(which are listed in Riibo Documentation in Fall 2019 Notes)
 
