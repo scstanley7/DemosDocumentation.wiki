@@ -10,3 +10,5 @@
 [DEMOs Administration](https://github.com/scstanley7/DemosDocumentation/wiki/DEMOs-Administration)
 <br>
 [DEMOs Fellows](https://github.com/scstanley7/DemosDocumentation/wiki/Digital-Humanities-Fellows)
+
+*website(that Suzanne is currently creating) can possibly be placed here when finished
