@@ -76,3 +76,6 @@ https://www.hathitrust.org/
 <br>
 Does have some current limitations though(which are listed in Riibo Documentation in Fall 2019 Notes)
 <br>
+
+## VR,MR,AR
+https://docs.google.com/document/d/16tJqUP_H0CXdaMfO6ylz5HmdlRnKGB1j0NqQBF5zx_o/edit?usp=sharing
