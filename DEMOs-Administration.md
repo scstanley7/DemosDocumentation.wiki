@@ -29,7 +29,9 @@ How it works: for the views of the fellows and those who do not have admin privi
 ## Administrative Contacts
 
 [Tarez Graban](https://english.fsu.edu/faculty/tarez-graban)
+<br>
 [Allen Romano](http://pih.fsu.edu/person/allen-romano)
+<br>
 [Sarah Stanley](https://guides.lib.fsu.edu/prf.php?account_id=78942)
 <br>
 <br>
