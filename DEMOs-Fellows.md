@@ -1,4 +1,4 @@
-Listed below are the current fellows participating in the DEMOs program
+Listed below are the current fellows participating in the DEMOs Center
 
 ## **Beth Coggeshall**
 [FSU Profile](https://modlang.fsu.edu/person/beth-coggeshall)
