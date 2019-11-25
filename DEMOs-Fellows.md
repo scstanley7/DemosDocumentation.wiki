@@ -1,5 +1,6 @@
 Listed below are the current fellows participating in the DEMOs Center
 
+*Order the names when you get back on - Wynona(11/25 note)
 ## **Beth Coggeshall**
 [FSU Profile](https://modlang.fsu.edu/person/beth-coggeshall)
 * **Summary:** Text analysis and viz. of the Dante Today posts - Dante Inferno Project
