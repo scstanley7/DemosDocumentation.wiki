@@ -31,12 +31,11 @@ This page contains DEMOs workflows
 * [OpenRefine](https://openrefine.org/)
 * [Open Refine Github](https://github.com/OpenRefine/OpenRefine)
 
-* Explain process used to clean corpus?(possible showcase in the wiki)
+* Explain the process used to clean corpus?(possible showcase in the wiki)
 
+## Social Media Analysis
 
-## Social media analysis
-
-* Reference Demos Google Sheet(current work in drive listed below)
+* Reference Demos Google Sheet(current work in drive listed below) - most likely best-suited documentation in 2019_ SummerInstitutes--->sharednotesNotes Documents-->dataSamples 
 
 ## Textual Analysis
 
@@ -61,16 +60,21 @@ This page contains DEMOs workflows
 
 * Possibly add links here for Fellows work
 
+## HathiTrust Topic Modeling
+
+* **Workflow:** Go from a collection in HathiTrust to bag-of-words methods (e.g. topic modeling) using extracted features. 
+* [Resource for HathiTrust](https://github.com/chennesy/htrc-ctawg)
+
 ## Website Related Work
 
 
 **Sites(place links here that fellows/interns made)**
 
-[Coggeshall](https://research.bowdoin.edu/dante-today/)
+* [Coggeshall](https://research.bowdoin.edu/dante-today/)
 
-[Wright-Cleveland](mewright.com)
+* [Wright-Cleveland](mewright.com)
 
-Websites for DH(add when it is done-currently Suzzanee is working on it)
+* Websites for DH(add when it is done-currently Suzzanee is working on it)
 
 ## Archaeological Workflows
 
@@ -86,4 +90,5 @@ Websites for DH(add when it is done-currently Suzzanee is working on it)
 
 
 ## VR,MR,AR
-[Introduction of VR,MR,AR Documentation](https://docs.google.com/document/d/16tJqUP_H0CXdaMfO6ylz5HmdlRnKGB1j0NqQBF5zx_o/edit?usp=sharing)
+
+* [Introduction of VR,MR,AR Documentation](https://docs.google.com/document/d/16tJqUP_H0CXdaMfO6ylz5HmdlRnKGB1j0NqQBF5zx_o/edit?usp=sharing)
