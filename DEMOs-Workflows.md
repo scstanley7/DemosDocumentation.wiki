@@ -5,7 +5,7 @@ This page contains DEMOs workflows
 * Toolkits
 ### List past and current involved scholarships/grant here???
 * [Mellon](https://mellon.org/programs/higher-education-and-scholarship-humanities/)
-* [ACLS](https://www.acls.org/programs/acls/) - Grant-Coggshell
+* [ACLS](https://www.acls.org/programs/acls/) - Grant-Coggeshall
 
 
 ### Fellowships:
